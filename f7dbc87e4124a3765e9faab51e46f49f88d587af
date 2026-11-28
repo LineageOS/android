@@ -69,6 +69,24 @@
       "parentUuid": "305c93c6_dc1e690d",
       "revId": "f7dbc87e4124a3765e9faab51e46f49f88d587af",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43875c7f_ee07a685",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-11-28T22:18:40Z",
+      "side": 1,
+      "message": "I\u0027d vote we just update _all_ of these on 24.2. Agreed with Aaron here.",
+      "parentUuid": "b188dddc_a0058a86",
+      "revId": "f7dbc87e4124a3765e9faab51e46f49f88d587af",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
