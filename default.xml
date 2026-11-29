@@ -278,7 +278,7 @@
   <project path="external/owasp/sanitizer" name="platform/external/owasp/sanitizer" remote="aosp" />
   <project path="external/pciutils" name="LineageOS/android_external_pciutils" />
   <project path="external/pcre" name="LineageOS/android_external_pcre" groups="pdk-cw-fs" />
-  <project path="external/pdfium" name="platform/external/pdfium" groups="pdk-cw-fs" remote="aosp" />
+  <project path="external/pdfium" name="LineageOS/android_external_pdfium" groups="pdk-cw-fs" />
   <project path="external/pigz" name="LineageOS/android_external_pigz" />
   <project path="external/pixman" name="platform/external/pixman" remote="aosp" />
   <!-- <project path="external/powertop" name="LineageOS/android_external_powertop" /> -->
