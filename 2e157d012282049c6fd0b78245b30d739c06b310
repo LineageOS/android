@@ -16,6 +16,24 @@
       "message": "Hi, no bumping security string in vendor/lineage?",
       "revId": "2e157d012282049c6fd0b78245b30d739c06b310",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "559a84e5_1c232fb1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-04T16:44:53Z",
+      "side": 1,
+      "message": "Not until ASB page is up https://source.android.com/docs/security/bulletin/2026/2026-12-01",
+      "parentUuid": "b0a2c2cf_e9cc5bca",
+      "revId": "2e157d012282049c6fd0b78245b30d739c06b310",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
