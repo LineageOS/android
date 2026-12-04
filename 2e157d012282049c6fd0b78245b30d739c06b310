@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0a2c2cf_e9cc5bca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 6360
+      },
+      "writtenOn": "2026-12-04T16:28:56Z",
+      "side": 1,
+      "message": "Hi, no bumping security string in vendor/lineage?",
+      "revId": "2e157d012282049c6fd0b78245b30d739c06b310",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
