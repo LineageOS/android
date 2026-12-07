@@ -4,7 +4,7 @@
     <linkfile src="kleaf/bazel.sh" dest="kernel/platform/kernel-6.18/tools/bazel"/>
     <linkfile src="kleaf/bzlmod/bazel.MODULE.bazel" dest="kernel/platform/kernel-6.18/MODULE.bazel"/>
   </project>
-  <project path="kernel/platform/kernel-6.18/common" name="kernel/common" groups="kernel-platform,kernel-platform-618" revision="android17-6.18-2026-06" remote="aosp"/>
+  <project path="kernel/platform/kernel-6.18/common" name="kernel/common" groups="kernel-platform,kernel-platform-618" revision="android17-6.18-2026-12" remote="aosp"/>
   <project path="kernel/platform/kernel-6.18/common-modules/wonder" name="kernel/common-modules/wonder" groups="kernel-platform,kernel-platform-618" revision="a65d973890da3140cda12b1a3c7e64bebc702d1b" remote="aosp"/>
   <project path="kernel/platform/kernel-6.18/common-modules/trusty" name="kernel/common-modules/trusty" groups="kernel-platform,kernel-platform-618" revision="main-kernel-2026" remote="aosp"/>
   <project path="kernel/platform/kernel-6.18/common-modules/virtio-media" name="platform/external/virtio-media" groups="kernel-platform,kernel-platform-618" revision="main-kernel-2026" remote="aosp"/>
