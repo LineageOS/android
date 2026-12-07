@@ -6,7 +6,7 @@
     <linkfile src="build_test.sh" dest="kernel/platform/kernel-6.1/build/build_test.sh" />
     <linkfile src="config.sh" dest="kernel/platform/kernel-6.1/build/config.sh" />
   </project>
-  <project path="kernel/platform/kernel-6.1/common" name="kernel/common" revision="android14-6.1-2026-09" upstream="android14-6.1-2026-09" dest-branch="android14-6.1-2026-09" remote="aosp" groups="kernel-platform,kernel-platform-61" />
+  <project path="kernel/platform/kernel-6.1/common" name="kernel/common" revision="android14-6.1-2026-12" upstream="android14-6.1-2026-12" dest-branch="android14-6.1-2026-12" remote="aosp" groups="kernel-platform,kernel-platform-61" />
   <!-- Uncomment for local testing only -->
   <!-- project path="kernel/platform/kernel-6.1/kernel/tests" name="kernel/tests" revision="main-kernel" clone-depth="1" / -->
   <project path="kernel/platform/kernel-6.1/kernel/configs" name="kernel/configs" revision="main" upstream="main" dest-branch="main" remote="aosp" groups="kernel-platform,kernel-platform-61" />
