@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45599445_51d7f99e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38927
+      },
+      "writtenOn": "2026-12-07T16:11:45Z",
+      "side": 1,
+      "message": "Hi, thanks for the December ASB merge. Unlike previous months (e.g. B_asb_2026-11 with \"release: Bump Security String to 2026-11-01\"), the B_asb_2026-12 topic has no  Security String bump in android_vendor_lineage, so lineage-23.2 builds still report 2026-11-01. Is the bump intentionally held back (e.g. remaining 2026-12 patches still pending), or just not pushed yet? Thanks!",
+      "revId": "34807ee765957d43e81407d7f8cf03fdf77f7009",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
