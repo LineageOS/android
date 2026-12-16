@@ -99,6 +99,7 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350-6.12/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450-6.6/Android.bp" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
@@ -120,6 +121,14 @@
   <project path="hardware/qcom-caf/sm8250/media" name="LineageOS/android_hardware_qcom_media" groups="qcom,kona" revision="lineage-24.0-caf-sm8250" />
   <project path="hardware/qcom-caf/sm8350/audio" name="LineageOS/android_hardware_qcom_audio" groups="qcom,lahaina" revision="lineage-24.0-caf-sm8350" />
   <project path="hardware/qcom-caf/sm8350/display" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8350" />
+  <project path="hardware/qcom-caf/sm8350-6.12/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,lahaina-6.12-vendor" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom,lahaina-6.12-audio" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,lahaina-6.12-audio" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" groups="qcom,lahaina-6.12-audio" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,lahaina-6.12-vendor" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" groups="qcom,lahaina-6.12-vendor" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/display/core" name="LineageOS/android_vendor_qcom_opensource_display-core" groups="qcom" revision="lineage-24.0-caf-sm8350-6.12" />
+  <project path="hardware/qcom-caf/sm8350-6.12/display/hal" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8350-6.12" />
   <project path="hardware/qcom-caf/sm8450/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
   <project path="hardware/qcom-caf/sm8450/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" groups="qcom" revision="lineage-24.0-caf-sm8450" />
   <project path="hardware/qcom-caf/sm8450/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-vendor" revision="lineage-24.0-caf-sm8450" />
