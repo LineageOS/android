@@ -47,4 +47,8 @@
   <project path="kernel/platform/kernel-6.6/external/toybox" name="platform/external/toybox" revision="main-kernel-build-2024" remote="aosp" groups="kernel-platform,kernel-platform-66" />
   <project path="kernel/platform/kernel-6.6/external/zlib" name="platform/external/zlib" revision="main-kernel-build-2024" remote="aosp" groups="kernel-platform,kernel-platform-66" />
   <project path="kernel/platform/kernel-6.6/external/zopfli" name="platform/external/zopfli" revision="main-kernel-build-2024" remote="aosp" groups="kernel-platform,kernel-platform-66" />
+
+  <!-- deps for merge dtb support -->
+  <project path="kernel/platform/kernel-6.6/external/dtc" name="LineageOS/android_external_dtc" groups="kernel-platform,kernel-platform-66" />
+  <project path="kernel/platform/kernel-6.6/system/tools/dtbtool" name="LineageOS/android_system_tools_dtbtool" groups="kernel-platform,kernel-platform-66" />
 </manifest>

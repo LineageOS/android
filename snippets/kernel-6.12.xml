@@ -65,4 +65,8 @@
   <project path="kernel/platform/kernel-6.12/external/rust/crates/zune-inflate" name="platform/external/rust/crates/zune-inflate" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/prebuilts/fuchsia_sdk" name="platform/prebuilts/fuchsia_sdk" clone-depth="1" revision="8e06e1900a87cb8eb666ed4cd92105f53ad87254" upstream="gbl-android16" dest-branch="gbl-android16" remote="aosp" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/system/core" name="platform/system/core" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
+
+  <!-- deps for merge dtb support -->
+  <project path="kernel/platform/kernel-6.12/external/dtc" name="LineageOS/android_external_dtc" groups="kernel-platform,kernel-platform-612" />
+  <project path="kernel/platform/kernel-6.12/system/tools/dtbtool" name="LineageOS/android_system_tools_dtbtool" groups="kernel-platform,kernel-platform-612" />
 </manifest>
