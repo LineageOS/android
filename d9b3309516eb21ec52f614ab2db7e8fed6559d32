@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1a06017a_335b29f2",
+        "filename": "snippets/kernel-5.15.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-27T22:54:30Z",
+      "side": 1,
+      "message": "There\u0027s only android13-5.15-2026-12 atm",
+      "parentUuid": "44c3cf3b_e4e45d3c",
+      "range": {
+        "startLine": 8,
+        "startChar": 104,
+        "endLine": 8,
+        "endChar": 106
+      },
+      "revId": "d9b3309516eb21ec52f614ab2db7e8fed6559d32",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5f2c4470_bc5ad12e",
         "filename": "snippets/kernel-6.6.xml",
         "patchSetId": 10
@@ -54,6 +78,30 @@
       "writtenOn": "2026-12-27T22:45:32Z",
       "side": 1,
       "message": "why",
+      "range": {
+        "startLine": 10,
+        "startChar": 102,
+        "endLine": 10,
+        "endChar": 104
+      },
+      "revId": "d9b3309516eb21ec52f614ab2db7e8fed6559d32",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "238e54a7_a431e300",
+        "filename": "snippets/kernel-6.6.xml",
+        "patchSetId": 10
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-27T22:54:30Z",
+      "side": 1,
+      "message": "Newer branch doesn\u0027t exist for 6.6 yet",
+      "parentUuid": "5f2c4470_bc5ad12e",
       "range": {
         "startLine": 10,
         "startChar": 102,
