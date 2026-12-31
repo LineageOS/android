@@ -55,7 +55,7 @@
   <project path="kernel/platform/kernel-6.12/external/avb" name="platform/external/avb" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/external/boringssl" name="platform/external/boringssl" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/external/compiler-rt" name="platform/external/compiler-rt" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
-  <project path="kernel/platform/kernel-6.12/external/dtc" name="platform/external/dtc" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
+  <project path="kernel/platform/kernel-6.12/external/dtc" name="LineageOS/android_external_dtc" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/external/libufdt" name="platform/system/libufdt" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/external/open-dice" name="platform/external/open-dice" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/external/elfutils" name="platform/external/elfutils" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
@@ -67,6 +67,5 @@
   <project path="kernel/platform/kernel-6.12/system/core" name="platform/system/core" revision="main-kernel-2025" remote="aosp" groups="kernel-platform,kernel-platform-612" />
 
   <!-- deps for merge dtb support -->
-  <project path="kernel/platform/kernel-6.12/external/dtc" name="LineageOS/android_external_dtc" groups="kernel-platform,kernel-platform-612" />
   <project path="kernel/platform/kernel-6.12/system/tools/dtbtool" name="LineageOS/android_system_tools_dtbtool" groups="kernel-platform,kernel-platform-612" />
 </manifest>
